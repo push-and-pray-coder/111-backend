@@ -31,6 +31,15 @@ def health_check():
 def register():
     new_user = request.get_json()
     print(new_user)
+
+    username = new_user["username"]
+    password = new_user["password"]
+
+    connection = sqlite3.connect(DB_NAME)
+    cursor = connection.cursor()
+    cursor.execute("INSERT INTO users (username, password) VALUES (?, ?)", (username, password))
+    connection.commit()
+    connection.close()
     
     return jsonify({
         "success" : True,
