@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+
+{%block content%}
+<div class="jumbotron">
+    <h1 class="display-4">Home</h1>
+    <p>My name is {{name}}</p>
+    <p class="lead">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Nulla, corporis?</p>
+    <hr class="my-4">
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda perspiciatis aut voluptatum quidem, optio omnis nemo facilis sint aliquam enim.</p>
+    <img class="mb-4" src="https://picsum.photos/200/300" alt="hero-image">
+    <p class="lead">
+        <a class="btn btn-primary btn-lg" href="{{url_for('about')}}" role="button">Learn more</a>
+    </p>
+</div>
+{% endblock content %}
