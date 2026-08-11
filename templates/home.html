@@ -2,14 +2,16 @@
 
 {%block content%}
 <div class="jumbotron">
-    <h1 class="display-4">Home</h1>
-    <p>My name is {{name}}</p>
-    <p class="lead">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Nulla, corporis?</p>
-    <hr class="my-4">
-    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda perspiciatis aut voluptatum quidem, optio omnis nemo facilis sint aliquam enim.</p>
-    <img class="mb-4" src="https://picsum.photos/200/300" alt="hero-image">
-    <p class="lead">
-        <a class="btn btn-primary btn-lg" href="{{url_for('about')}}" role="button">Learn more</a>
-    </p>
+    <div class="d-flex flex-column align-items-center">
+        <h1 class="display-4">Home</h1>
+        <p>My name is {{name}}</p>
+        <p class="lead">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Nulla, corporis?</p>
+    </div>
+    <hr>
+    <div class="d-flex flex-column gap-2">
+        <img class="w-50 rounded hero-image mx-auto" src="https://picsum.photos/200" alt="hero-image">
+        <a class="btn btn-primary btn-lg mx-auto" href="{{url_for('about')}}" role="button">Learn more</a>
+    </div>
+
 </div>
 {% endblock content %}

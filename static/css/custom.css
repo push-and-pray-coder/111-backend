@@ -1,0 +1,14 @@
+:root {
+    --bs-primary: #1e3a5f;
+    --bs-primary-rgb: 30, 58, 95;
+}
+
+body {
+    background-color: #f4f7fb;
+}
+
+.hero-image{
+        max-height: 50vh;
+        width: auto;
+        object-fit: contain;
+}
